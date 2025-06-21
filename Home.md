@@ -9,7 +9,9 @@ You have to update some paths in the TDUIMOD/Directory.Build.props file
 * Net6Dir needs to point to your local installation of dotnet 6. For some reason, compilation does not work when using what MelonLoader creates for some files
 
 ## Building the project
-When building the project, the game will start right after. If you don't like this, comment out the part in the TDUIMOD/TowerDominionUIMod.csproj accordingly
+You need to build the Addressables first in the Unity project! See further below.
+
+When building the C# project, the game will start right after. If you don't like this, comment out the part in the TDUIMOD/TowerDominionUIMod.csproj accordingly
 
 ## Unity preparation
 Install Unity 2022.3.21f1
@@ -21,6 +23,4 @@ Use AssetRipper to extract the assets of the game. Copy the following directorie
 
 Build the Addressables in Unity by going to:
 
-`Window -> Asset Management -> Addressables -> Groups`
-
-In this window, find the Build dropdown on the top right, click `New Build -> Default Build Script`
+`Tools -> Build Addressables`
